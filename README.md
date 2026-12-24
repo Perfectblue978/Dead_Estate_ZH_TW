@@ -20,7 +20,7 @@
 - 需要 Windows x64、.NET Framework 4.x 及 Microsoft Visual C++ x64 執行階段。缺少執行階段時，請至 [Microsoft 官方網站](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist) 取得。
 - 本套件為非官方差分補丁，不提供完整遊戲。第三方授權及來源見補丁內的 `THIRD_PARTY_NOTICES.md` 與 `licenses/`。
 
-## 署名
+## 製作
 
 **繁中漢化：Perfectblue & Codex**
 
